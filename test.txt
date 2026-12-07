@@ -1,0 +1,21 @@
+
+Parameter1                   |                   Parameter2 |    r |        95% CI | t(118) |         p
+-------------------------------------------------------------------------------------------------------
+CR_figuras                   |                   CR_valores | 0.06 | [-0.13, 0.23] |   0.60 | > .999   
+CR_figuras                   |               CR_fundamentos | 0.34 | [ 0.17, 0.49] |   3.95 | 0.001**  
+CR_figuras                   | CR_indicadores_cuantitativos | 0.20 | [ 0.02, 0.37] |   2.21 | 0.175    
+CR_figuras                   |  CR_dispositivos_de_medicion | 0.04 | [-0.14, 0.22] |   0.42 | > .999   
+CR_figuras                   |      CR_lenguaje_de_eficacia | 0.38 | [ 0.22, 0.52] |   4.48 | < .001***
+CR_valores                   |               CR_fundamentos | 0.19 | [ 0.01, 0.36] |   2.12 | 0.181    
+CR_valores                   | CR_indicadores_cuantitativos | 0.43 | [ 0.27, 0.56] |   5.15 | < .001***
+CR_valores                   |  CR_dispositivos_de_medicion | 0.04 | [-0.14, 0.22] |   0.46 | > .999   
+CR_valores                   |      CR_lenguaje_de_eficacia | 0.16 | [-0.02, 0.33] |   1.79 | 0.303    
+CR_fundamentos               | CR_indicadores_cuantitativos | 0.60 | [ 0.47, 0.70] |   8.08 | < .001***
+CR_fundamentos               |  CR_dispositivos_de_medicion | 0.27 | [ 0.10, 0.43] |   3.09 | 0.020*   
+CR_fundamentos               |      CR_lenguaje_de_eficacia | 0.81 | [ 0.74, 0.86] |  14.92 | < .001***
+CR_indicadores_cuantitativos |  CR_dispositivos_de_medicion | 0.25 | [ 0.08, 0.41] |   2.84 | 0.037*   
+CR_indicadores_cuantitativos |      CR_lenguaje_de_eficacia | 0.61 | [ 0.49, 0.71] |   8.40 | < .001***
+CR_dispositivos_de_medicion  |      CR_lenguaje_de_eficacia | 0.31 | [ 0.14, 0.46] |   3.51 | 0.006**  
+
+p-value adjustment method: Holm (1979)
+Observations: 120
